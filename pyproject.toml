@@ -1,0 +1,8 @@
+[project]
+name = "sec19-sampling-variance-count"
+version = "0.1.0"
+description = "Per-shard mean estimation trading answer accuracy against serialized model bytes"
+requires-python = ">=3.9"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
